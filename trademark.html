@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상표 출원 - 유니크 특허법률사무소</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            color: #2F3B40;
+            background-color: #f9fafb;
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            color: #2F3B40;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+            padding: 0.5rem 0.25rem;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: #54B435;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #54B435;
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            min-width: 200px;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+            border-radius: 4px;
+            padding: 0.5rem 0;
+            z-index: 100;
+            margin-top: 10px;
+        }
+        
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+        
+        .dropdown-item {
+            display: block;
+            padding: 0.75rem 1.25rem;
+            color: #2F3B40;
+            white-space: nowrap;
+            transition: background 0.3s, color 0.3s;
+        }
+        
+        .dropdown-item:hover {
+            background: #EDFBE2;
+            color: #54B435;
+        }
+        
+        .hero {
+            position: relative;
+            padding: 4rem 0; /* 높이 조절 */
+            background: linear-gradient(135deg, #e9eff1 0%, #d8e1e6 100%);
+            margin-top: 80px;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            color: #0F172A;
+        }
+        
+        .hero-content p {
+            color: #2F3B40;
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            color: #0F172A;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            width: 60px;
+            height: 3px;
+            background: #54B435;
+            transform: translateX(-50%);
+        }
+        
+        .info-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #e5e7eb;
+            height: 100%;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(84, 180, 53, 0.15);
+        }
+        
+        .info-icon {
+            width: 60px;
+            height: 60px;
+            background: #f0fdf4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+        
+        .info-icon i {
+            font-size: 24px;
+            color: #54B435;
+        }
+        
+        .process-step {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+            border-left: 4px solid #54B435;
+        }
+        
+        .process-number {
+            width: 40px;
+            height: 40px;
+            background: #54B435;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            position: absolute;
+            left: -22px;
+            top: 20px;
+        }
+        
+        .cost-table {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .cost-table th {
+            background: #54B435;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .cost-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+            text-align: center;
+        }
+        
+        .cost-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .btn-primary {
+            background: #54B435;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s;
+            display: inline-block;
+            text-decoration: none;
+        }
+        
+        .btn-primary:hover {
+            background: #469b2d;
+            color: white;
+        }
+
+        .btn-outline {
+            border: 2px solid #54B435;
+            color: #54B435;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s, color 0.3s;
+            display: inline-block;
+            text-decoration: none;
+        }
+        
+        .btn-outline:hover {
+            background: #54B435;
+            color: white;
+        }
+
+        .highlight-box {
+            background: #EDFBE2;
+            border-left: 4px solid #54B435;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        
+        .case-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+            border: 1px solid #e5e7eb;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        .case-header {
+            background: linear-gradient(135deg, #54B435 0%, #16a34a 100%);
+            color: white;
+            padding: 1rem;
+        }
+        
+        .footer {
+            background: #0F172A;
+            color: #e2e8f0;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- 헤더 -->
+<div id="header-placeholder"></div>
+    <!-- 히어로 섹션 -->
+    <section class="hero flex items-center justify-center">
+        <div class="container mx-auto z-10">
+            <div class="hero-content">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">상표 출원</h1>
+                <p class="text-lg my-6 max-w-3xl mx-auto">
+                    당신의 브랜드를 지키는 가장 확실한 방법,<br>
+                    사업의 첫인상이자 강력한 자산이 됩니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 상표 출원의 중요성 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">왜 상표 출원이 필수일까요?</h2>
+            <p class="text-center text-[#2F3B40] mb-12">작은 투자로 미래의 큰 분쟁을 막고, 브랜드 가치를 수십 배로 키울 수 있습니다.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+                <div class="info-card p-6">
+                    <div class="info-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">독점적 권리 확보</h3>
+                    <p class="text-[#2F3B40] text-center">
+                        등록된 상표는 전국에 걸쳐 독점적으로 사용할 권리가 생겨, 타인의 모방과 도용을 막을 수 있습니다.
+                    </p>
+                </div>
+                <div class="info-card p-6">
+                    <div class="info-icon"><i class="fas fa-store"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">온라인 비즈니스 보호</h3>
+                    <p class="text-[#2F3B40] text-center">
+                        네이버 스마트스토어, 쿠팡, 인스타그램 등에서 내 상품을 무단으로 판매하는 행위를 즉각 중단시킬 수 있습니다.
+                    </p>
+                </div>
+                <div class="info-card p-6">
+                    <div class="info-icon"><i class="fas fa-handshake"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">브랜드 신뢰도 상승</h3>
+                    <p class="text-[#2F3B40] text-center">
+                        ® 마크 사용으로 소비자에게 전문성과 신뢰감을 주며, 프랜차이즈나 대리점 모집 시 강력한 무기가 됩니다.
+                    </p>
+                </div>
+                <div class="info-card p-6">
+                    <div class="info-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">무형자산 가치</h3>
+                    <p class="text-[#2F3B40] text-center">
+                        상표권은 매각, 담보 설정, 라이센싱이 가능한 재산권으로, 기업 가치를 높이는 핵심 요소입니다.
+                    </p>
+                </div>
+                <div class="info-card p-6">
+                    <div class="info-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">분쟁의 사전 예방</h3>
+                    <p class="text-[#2F3B40] text-center">
+                        열심히 키운 내 브랜드를 어느 날 갑자기 사용하지 못하게 되는 최악의 상황을 미리 방지할 수 있습니다.
+                    </p>
+                </div>
+                <div class="info-card p-6">
+                    <div class="info-icon"><i class="fas fa-trophy"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">정부지원사업 우대</h3>
+                    <p class="text-[#2F3B40] text-center">
+                        상표권을 보유한 기업은 청년창업사관학교 등 각종 정부지원사업 선정 시 가산점을 받을 수 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 유니크의 상표 등록 성공사례 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">유니크의 상표 등록 성공사례</h2>
+            <p class="text-center text-[#2F3B40] mb-12">유니크는 결과로 증명합니다. 대표님의 성공이 유니크의 성공입니다.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3 class="text-xl font-bold">F&B 프랜차이즈 '우주떡볶이'</h3>
+                        <p class="text-sm opacity-90">유사 상표 극복 및 등록 성공</p>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <p class="text-[#2F3B40] mb-4 flex-grow">
+                            "비슷한 이름의 떡볶이 가게가 많아 등록이 어려울 거라 생각했습니다. 유니크는 식별력이 약한 '떡볶이' 대신 '우주'라는 단어의 독창성을 강조하고, 로고의 디자인적 차별성을 함께 주장하여 최종 등록에 성공했습니다. 덕분에 안심하고 가맹사업을 확장하고 있습니다."
+                        </p>
+                        <div class="text-sm text-[#54B435] font-semibold mt-auto">
+                            <i class="fas fa-check-circle mr-2"></i><strong>핵심 전략:</strong> 식별력 강화 및 로고 디자인 연계
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3 class="text-xl font-bold">반려동물 용품 '댕냥이'</h3>
+                        <p class="text-sm opacity-90">온라인 스토어 권리 보호</p>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <p class="text-[#2F3B40] mb-4 flex-grow">
+                            "스마트스토어에서 저희 제품과 브랜드를 그대로 베껴 파는 셀러 때문에 골머리를 앓았습니다. 유니크를 통해 상표권을 확보한 후, 즉시 내용증명을 보내고 오픈마켓에 판매중지요청을 하여 모든 모방 판매를 중단시킬 수 있었습니다. 진작 할 걸 후회했습니다."
+                        </p>
+                        <div class="text-sm text-[#54B435] font-semibold mt-auto">
+                            <i class="fas fa-check-circle mr-2"></i><strong>핵심 성과:</strong> 모방 판매 중단 및 온라인 시장 보호
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://blog.naver.com/PostList.naver?blogId=unicpat&categoryNo=1" target="_blank" class="btn-outline">
+                    <i class="fas fa-external-link-alt mr-2"></i>블로그로 더 많은 사례 보러가기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 출원 절차 안내 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">상표 출원 절차</h2>
+            <p class="text-center text-[#2F3B40] mb-12">신속하고 체계적인 5단계 프로세스로 대표님의 소중한 브랜드를 지켜드립니다.</p>
+            
+            <div class="space-y-8">
+                <div class="process-step p-8 ml-8">
+                    <div class="process-number">1</div>
+                    <h3 class="text-xl font-bold mb-3 text-[#0F172A]">무료 상담 및 등록 가능성 검토</h3>
+                    <p class="text-[#2F3B40]">대표님의 브랜드(상호, 로고)에 대해 무료로 상담하고, KIPRIS를 통해 동일·유사한 선행 상표를 정밀하게 검토하여 등록 가능성을 진단합니다.</p>
+                </div>
+                
+                <div class="process-step p-8 ml-8">
+                    <div class="process-number">2</div>
+                    <h3 class="text-xl font-bold mb-3 text-[#0F172A]">출원 전략 수립 및 서류 작성</h3>
+                    <p class="text-[#2F3B40]">가장 적합한 상품분류(지정상품)를 선정하고, 거절 가능성을 최소화하는 방향으로 출원 전략을 수립합니다. 이후 전문 변리사가 직접 출원 서류를 꼼꼼하게 작성합니다.</p>
+                </div>
+
+                <div class="process-step p-8 ml-8">
+                    <div class="process-number">3</div>
+                    <h3 class="text-xl font-bold mb-3 text-[#0F172A]">특허청 출원 및 심사</h3>
+                    <p class="text-[#2F3B40]">작성된 서류를 특허청에 신속하게 제출하여 출원일을 확보합니다. 이후 약 10~12개월간 (빠른 심사 신청시 3개월 이내) 특허청 심사관이 등록 요건을 심사하게 되며, 유니크가 모든 과정을 모니터링합니다.</p>
+                </div>
+
+                <div class="process-step p-8 ml-8">
+                    <div class="process-number">4</div>
+                    <h3 class="text-xl font-bold mb-3 text-[#0F172A]">의견제출통지서 대응 (필요시)</h3>
+                    <p class="text-[#2F3B40]">만약 심사 과정에서 거절이유가 발견되면, 유니크의 전문 변리사가 법리적 주장과 보정서를 통해 논리적으로 반박하여 등록 가능성을 최대한 높입니다.</p>
+                </div>
+
+                <div class="process-step p-8 ml-8">
+                    <div class="process-number">5</div>
+                    <h3 class="text-xl font-bold mb-3 text-[#0F172A]">등록 결정 및 권리 관리</h3>
+                    <p class="text-[#2F3B40]">최종 등록 결정이 나면 등록료를 납부하고 상표 등록증을 발급받습니다. 이후 10년간 권리가 유지되며, 유니크에서 갱신 시점을 놓치지 않도록 관리해 드립니다.</p>
+                </div>
+            </div>
+            
+            <!-- START: 추가된 내용 -->
+            <div class="highlight-box mt-12">
+                <h4 class="text-xl font-bold mb-3 text-[#0F172A]">
+                    <i class="fas fa-rocket text-[#54B435] mr-2"></i>
+                    심사 기간 및 우선심사 안내
+                </h4>
+                <p class="text-[#2F3B40]">
+                    작성된 서류를 특허청에 신속하게 제출하여 출원일을 확보합니다. 이후 약 10~12개월간 (빠른 심사 신청시 3개월 이내) 특허청 심사관이 등록 요건을 심사하게 되며, 유니크가 모든 과정을 모니터링합니다.
+                </p>
+            </div>
+            <!-- END: 추가된 내용 -->
+
+        </div>
+    </section>
+
+    <!-- 비용 안내 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">비용 안내</h2>
+            <p class="text-center text-[#2F3B40] mb-12">거품을 뺀 합리적인 비용으로 최고의 결과를 약속합니다.</p>
+            
+            <div class="max-w-lg mx-auto">
+                <!-- 상표 비용표 -->
+                <div class="cost-table">
+                    <table class="w-full">
+                        <thead>
+                            <tr><th colspan="2" class="text-xl">상표 출원 비용 (1상품류 기준)</th></tr>
+                            <tr><th>구분</th><th>비용 (VAT 별도)</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-semibold text-left pl-4">출원 시</td>
+                                <td>
+                                    <strong>대리인 수수료: 200,000원</strong><br>
+                                    특허청 관납료: 62,000원<br>
+                                    (전자출원 시 56,000원)
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-left pl-4">등록 시</td>
+                                <td>
+                                    <strong>대리인 수수료: 200,000원</strong><br>
+                                    등록료(10년): 220,120원
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-left pl-4">중간사건 대응 시</td>
+                                <td><strong>대리인 수수료: 없음</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="highlight-box mt-8">
+                <h4 class="text-xl font-bold mb-3 text-[#0F172A]">
+                    <i class="fas fa-info-circle text-[#54B435] mr-2"></i>
+                    비용 절감 Tip!
+                </h4>
+                <p class="text-[#2F3B40]">
+                    개인, 중소기업, 스타트업의 경우 특허청 관납료의 <strong>70% 감면</strong> 혜택을 받을 수 있습니다. 유니크에서 감면 신청까지 꼼꼼하게 챙겨드립니다.
+                    정부지원사업(IP나래, 디딤돌 등)을 활용하면 대리인 수수료까지 지원받을 수 있으니, 지금 바로 문의주세요.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 섹션 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4 text-[#0F172A]">내 브랜드를 지키는 일, 더 이상 미루지 마세요.</h2>
+            <p class="text-xl mb-8 text-[#2F3B40]">
+                지금 이 순간에도 누군가 당신의 브랜드를 탐내고 있을지 모릅니다.<br>
+                유니크의 전문가가 가장 빠르고 확실하게 지켜드리겠습니다.
+            </p>
+            <a href="../contact.html" class="btn-primary text-lg px-8 py-3">
+                <i class="fas fa-rocket mr-2"></i>지금 바로 무료상담 신청하기
+            </a>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+<div id="footer-placeholder"></div>
+<script src="load.js"></script>
+</body>
+</html>

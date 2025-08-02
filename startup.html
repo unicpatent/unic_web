@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>창업 및 스타트업 특화 서비스 - 유니크 특허사무소</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            color: #2F3B40;
+            background-color: #EDFBE2;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            color: #2F3B40;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+            padding: 0.5rem 0.25rem;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: #54B435;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #54B435;
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            min-width: 200px;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+            border-radius: 4px;
+            padding: 0.5rem 0;
+            z-index: 100;
+            margin-top: 10px;
+        }
+        
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+        
+        .dropdown-item {
+            display: block;
+            padding: 0.75rem 1.25rem;
+            color: #2F3B40;
+            white-space: nowrap;
+            transition: background 0.3s, color 0.3s;
+        }
+        
+        .dropdown-item:hover {
+            background: #f0fdf4;
+            color: #54B435;
+        }
+        
+        .hero {
+            position: relative;
+            height: 500px;
+            background: linear-gradient(135deg, #54B435 0%, #16a34a 100%);
+            color: white;
+            margin-top: 80px;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            color: #0F172A;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            width: 60px;
+            height: 3px;
+            background: #54B435;
+            transform: translateX(-50%);
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(84, 180, 53, 0.1);
+        }
+        
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: #f0fdf4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+        
+        .service-icon i {
+            font-size: 24px;
+            color: #54B435;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border: 1px solid #e5e7eb;
+            border-left: 4px solid #54B435;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-3px);
+        }
+        
+        .benefit-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-3px);
+        }
+        
+        .btn-primary {
+            background: #54B435;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s;
+            display: inline-block;
+            text-decoration: none;
+        }
+        
+        .btn-primary:hover {
+            background: #469b2d;
+            color: white;
+        }
+        
+        .btn-outline {
+            border: 2px solid #54B435;
+            color: #54B435;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s, color 0.3s;
+            display: inline-block;
+            text-decoration: none;
+        }
+        
+        .btn-outline:hover {
+            background: #54B435;
+            color: white;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: #54B435;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin: 0 auto 1rem;
+        }
+
+        .process-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+            position: relative;
+        }
+
+        .testimonial-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+        }
+
+        .footer {
+            background: #0F172A;
+            color: #e2e8f0;
+        }
+        
+        .contact-info i {
+            width: 24px;
+            margin-right: 10px;
+            color: #54B435;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            border: 1px solid #54B435;
+            border-radius: 8px;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 2px solid #e5e7eb;
+            transition: border-color 0.3s, transform 0.3s;
+        }
+
+        .pricing-card.featured {
+            border-color: #54B435;
+            transform: scale(1.05);
+        }
+
+        .pricing-card:hover {
+            border-color: #54B435;
+        }
+    </style>
+</head>
+<body>
+    <!-- 헤더 -->
+   <!-- START: 수정된 헤더 (이 코드를 모든 HTML 파일에 공통으로 사용하세요) -->
+ <div id="header-placeholder"></div>
+
+    <!-- 히어로 섹션 -->
+    <section class="hero flex items-center justify-center">
+        <div class="container mx-auto z-10">
+            <div class="hero-content">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4" style="line-height: 1.5;">창업자와 스타트업을 위한<br>특별한 지식재산권 서비스</h1>
+                <p class="text-lg my-8 text-gray-100 max-w-3xl mx-auto">스타트업 창업 경험이 있는 전문 변리사가 여러분의 아이디어를<br>든든한 지식재산권으로 보호하고 사업 성공을 함께 이뤄나갑니다</p>
+                <a href="contact.html" class="bg-white text-green-800 hover:bg-gray-100 text-lg font-bold py-3 px-8 rounded-lg transition-all mt-8 inline-block">무료 상담 신청하기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 창업자를 위한 특별한 이유 섹션 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">왜 창업자들이 유니크를 선택할까요?</h2>
+            <p class="text-center text-[#2F3B40] text-lg max-w-3xl mx-auto mb-16">
+                단순한 출원 대행이 아닌, 창업자의 관점에서 실질적으로 도움이 되는<br>
+                지식재산권 전략과 비즈니스 컨설팅을 함께 제공합니다
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card p-8">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-[#0F172A]">스타트업 창업 경험 보유</h3>
+                    <p class="text-[#2F3B40] text-center">대표 변리사가 직접 스타트업을 창업하고 정부 연구과제, 투자유치까지 경험한 실전 전문가로서 창업자의 고민을 누구보다 잘 이해합니다.</p>
+                </div>
+                
+                <div class="feature-card p-8">
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-[#0F172A]">아이디어 현실화 전문가</h3>
+                    <p class="text-[#2F3B40] text-center">초기 컨셉부터 특허등록, 상표등록, 기술이전, 상업화까지 전 과정을 컨설팅해드립니다. 단순히 출원만 하는 곳이 아닙니다.</p>
+                </div>
+                
+                <div class="feature-card p-8">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-[#0F172A]">창업자 친화적 서비스</h3>
+                    <p class="text-[#2F3B40] text-center">스타트업의 자금 상황을 고려한 유연한 비용 구조와 정부지원사업 연계를 통해 창업자의 부담을 최소화합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 핵심 서비스 섹션 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">창업 & 스타트업 특화 서비스</h2>
+            <p class="text-center text-[#2F3B40] mb-12">창업 단계별로 필요한 지식재산권 서비스를 체계적으로 제공합니다</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- IP 포트폴리오 전략 수립 -->
+                <div class="service-card p-8">
+                    <div class="service-icon">
+                        <i class="fas fa-chess"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-[#0F172A]">IP 포트폴리오 전략 수립</h3>
+                    <ul class="text-[#2F3B40] space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>사업 모델 분석을 통한 맞춤형 IP 전략 설계</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>경쟁사 특허 분석 및 회피 설계 방안 제시</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>단계별 출원 로드맵 및 우선순위 설정</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>투자유치 및 사업확장 단계별 IP 전략 수립</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 정부지원사업 연계 컨설팅 -->
+                <div class="service-card p-8">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-[#0F172A]">정부지원사업 연계 컨설팅</h3>
+                    <ul class="text-[#2F3B40] space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>IP-R&D 연계 지원사업 신청 컨설팅</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>IP 바우처, IP 나래 프로그램 등 정부지원 활용</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>사업계획서 작성 및 IP 파트 전문 컨설팅</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>기술사업화 지원사업 연계 및 기술이전 지원</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 투자유치용 IP 실사 및 자문 -->
+                <div class="service-card p-8">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-[#0F172A]">투자유치용 IP 실사 및 자문</h3>
+                    <ul class="text-[#2F3B40] space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>기술 가치평가 및 IP 가치평가 지원</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>투자자 대상 IP 포트폴리오 설명 자료 작성</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>IP 실사 대응 및 권리 안정성 검토</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>라이센싱 전략 수립 및 수익화 방안 제시</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 스타트업 맞춤형 비용 플랜 -->
+                <div class="service-card p-8">
+                    <div class="service-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-[#0F172A]">스타트업 맞춤형 비용 플랜</h3>
+                    <ul class="text-[#2F3B40] space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>창업 초기 자금상황을 고려한 유연한 결제 방식</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>정부지원금 활용한 할인 혜택 제공</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>패키지 할인 및 장기 계약 특별 혜택</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#54B435] mt-1 mr-3"></i>
+                            <span>성과 연동형 수수료 구조 옵션 제공</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 서비스 프로세스 섹션 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">서비스 프로세스</h2>
+            <p class="text-center text-[#2F3B40] mb-12">체계적이고 단계적인 접근으로 최적의 결과를 보장합니다</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="process-card p-6 text-center">
+                    <div class="step-number">1</div>
+                    <h3 class="text-lg font-bold mb-3 text-[#0F172A]">무료 상담 및 분석</h3>
+                    <p class="text-[#2F3B40] text-sm">사업 모델과 기술 분석을 통한 IP 전략 방향 설정</p>
+                </div>
+                
+                <div class="process-card p-6 text-center">
+                    <div class="step-number">2</div>
+                    <h3 class="text-lg font-bold mb-3 text-[#0F172A]">맞춤형 전략 수립</h3>
+                    <p class="text-[#2F3B40] text-sm">창업 단계와 목표에 맞는 IP 포트폴리오 전략 설계</p>
+                </div>
+                
+                <div class="process-card p-6 text-center">
+                    <div class="step-number">3</div>
+                    <h3 class="text-lg font-bold mb-3 text-[#0F172A]">출원 및 등록</h3>
+                    <p class="text-[#2F3B40] text-sm">우선순위에 따른 단계적 출원 진행 및 권리 확보</p>
+                </div>
+                
+                <div class="process-card p-6 text-center">
+                    <div class="step-number">4</div>
+                    <h3 class="text-lg font-bold mb-3 text-[#0F172A]">사후 관리 및 활용</h3>
+                    <p class="text-[#2F3B40] text-sm">지속적인 모니터링과 사업화 연계 지원</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 특별 혜택 섹션 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">창업자 특별 혜택</h2>
+            <p class="text-center text-[#2F3B40] mb-12">유니크 특허사무소만의 창업자를 위한 특별한 혜택을 제공합니다</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="benefit-card p-6">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-center mb-3 text-[#0F172A]">첫 상담 무료</h3>
+                    <p class="text-[#2F3B40] text-center text-sm">창업 아이템 분석부터 IP 전략 수립까지 첫 상담은 무료로 진행합니다</p>
+                </div>
+                
+                <div class="benefit-card p-6">
+                    <div class="service-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-center mb-3 text-[#0F172A]">패키지 할인</h3>
+                    <p class="text-[#2F3B40] text-center text-sm">특허+상표 동시 출원 시 최대 20% 할인 혜택을 제공합니다</p>
+                </div>
+                
+                <div class="benefit-card p-6">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-center mb-3 text-[#0F172A]">분할 결제</h3>
+                    <p class="text-[#2F3B40] text-center text-sm">창업 초기 자금 부담을 고려한 유연한 분할 결제 시스템 운영</p>
+                </div>
+                
+                <div class="benefit-card p-6">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-center mb-3 text-[#0F172A]">24/7 상담 지원</h3>
+                    <p class="text-[#2F3B40] text-center text-sm">이메일을 통한 24시간 상담 지원으로 언제든 문의 가능합니다</p>
+                </div>
+                
+                <div class="benefit-card p-6">
+                    <div class="service-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-center mb-3 text-[#0F172A]">네트워킹 지원</h3>
+                    <p class="text-[#2F3B40] text-center text-sm">창업 생태계 내 투자자, 액셀러레이터 연결 및 네트워킹 지원</p>
+                </div>
+                
+                <div class="benefit-card p-6">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-center mb-3 text-[#0F172A]">교육 프로그램</h3>
+                    <p class="text-[#2F3B40] text-center text-sm">창업자를 위한 IP 교육 프로그램 및 워크샵 무료 참여 기회</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 성공 사례 섹션 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">창업자 성공 사례</h2>
+            <p class="text-center text-[#2F3B40] mb-12">유니크와 함께 성공한 창업자들의 생생한 후기를 확인하세요</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="service-icon mr-4">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-[#0F172A]">테크 스타트업 A사 대표</h3>
+                            <p class="text-sm text-gray-500">AI 기반 솔루션 개발</p>
+                        </div>
+                    </div>
+                    <p class="text-[#2F3B40] mb-4">"다른 곳에서 두 번이나 특허로는 불가능한 발명품이라는 말을 들었던 저에게 이준혁 변리사님은 가능성이 있어보인다며 함께 만들어보자 해주셨어요. 덕분에 특허도 등록하고 시리즈 A 투자도 성공적으로 유치했습니다."</p>
+                    <div class="flex items-center text-sm text-[#54B435]">
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <span class="ml-2">5.0</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="service-icon mr-4">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-[#0F172A]">바이오 헬스케어 B사 대표</h3>
+                            <p class="text-sm text-gray-500">의료기기 개발</p>
+                        </div>
+                    </div>
+                    <p class="text-[#2F3B40] mb-4">"창업 초기부터 IP 전략을 체계적으로 세워주셔서 FDA 승인과 해외 진출에서 큰 도움이 되었습니다. 정부지원사업도 연계해주셔서 자금 부담도 크게 줄일 수 있었어요."</p>
+                    <div class="flex items-center text-sm text-[#54B435]">
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <i class="fas fa-star mr-1"></i>
+                        <span class="ml-2">5.0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 비용 안내 섹션 삭제됨 -->
+
+    <!-- FAQ 섹션 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">자주 묻는 질문</h2>
+            <p class="text-center text-[#2F3B40] mb-12">창업자들이 가장 많이 궁금해하는 질문들을 모았습니다</p>
+            
+            <div class="max-w-4xl mx-auto space-y-6">
+                <div class="service-card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-3">Q. 창업 초기인데 특허출원이 꼭 필요한가요?</h3>
+                    <p class="text-[#2F3B40]">A. 창업 초기일수록 특허출원이 중요합니다. 투자유치 시 기술력 증명, 경쟁사 견제, 향후 라이센싱 수익 창출 등 다양한 이점이 있습니다. 또한 정부지원사업 지원 시에도 IP 보유 여부가 중요한 평가 요소가 됩니다.</p>
+                </div>
+                
+                <div class="service-card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-3">Q. 정부지원금으로 특허출원 비용을 줄일 수 있나요?</h3>
+                    <p class="text-[#2F3B40]">A. 네, 다양한 정부지원사업을 활용할 수 있습니다. IP-R&D, IP 바우처, IP 나래 프로그램 등을 통해 최대 80%까지 비용 지원을 받을 수 있습니다. 저희가 적합한 지원사업을 찾아 신청부터 관리까지 도와드립니다.</p>
+                </div>
+                
+                <div class="service-card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-3">Q. 투자유치를 준비 중인데 어떤 도움을 받을 수 있나요?</h3>
+                    <p class="text-[#2F3B40]">A. IP 실사 대응, 기술가치평가, 투자자용 IP 포트폴리오 자료 작성 등을 지원합니다. 스타트업 창업 경험이 있는 변리사가 투자자 관점에서 IP 전략을 수립해드립니다.</p>
+                </div>
+                
+                <div class="service-card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-3">Q. 해외진출을 고려하고 있는데 해외특허도 가능한가요?</h3>
+                    <p class="text-[#2F3B40]">A. 물론입니다. PCT 국제출원, 미국/중국/일본/유럽 등 주요국 특허출원을 지원합니다. 해외진출 계획에 맞는 최적의 출원 전략을 수립해드리며, 현지 대리인과의 협업을 통해 전문적인 서비스를 제공합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 상담 신청 섹션 삭제됨 -->
+
+    <!-- 푸터 -->
+    <div id="footer-placeholder"></div>
+<script src="load.js"></script>
+
+</body>
+</html>

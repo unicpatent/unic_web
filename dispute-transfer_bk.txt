@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>유니크 특허법률사무소 - IP 분쟁대응/기술이전</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            color: #2F3B40; /* 본문 텍스트 색상 */
+            background-color: #f9fafb;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-link {
+            color: #2F3B40;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+            padding: 0.5rem 0.25rem;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: #54B435;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #54B435;
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            min-width: 200px;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+            border-radius: 4px;
+            padding: 0.5rem 0;
+            z-index: 100;
+            margin-top: 10px;
+        }
+        
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+        
+        .dropdown-item {
+            display: block;
+            padding: 0.75rem 1.25rem;
+            color: #2F3B40;
+            white-space: nowrap;
+            transition: background 0.3s, color 0.3s;
+        }
+        
+        .dropdown-item:hover {
+            background: #f0fdf4;
+            color: #54B435;
+        }
+
+        .sub-hero {
+            background-color: #0F172A;
+            color: white;
+            padding: 8rem 0 4rem 0;
+            margin-top: 80px;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            color: #0F172A;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            width: 60px;
+            height: 3px;
+            background: #54B435;
+            transform: translateX(-50%);
+        }
+        
+        .info-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-left: 5px solid #54B435;
+            padding: 2rem;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding-bottom: 2.5rem;
+        }
+
+        .process-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 40px;
+            bottom: 0;
+            width: 2px;
+            background-color: #e5e7eb;
+        }
+
+        .process-icon {
+            width: 40px;
+            height: 40px;
+            background: #54B435;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            z-index: 1;
+        }
+
+        .case-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #e5e7eb;
+            overflow: hidden;
+        }
+
+        .case-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(84, 180, 53, 0.1);
+        }
+
+        .btn-primary {
+            background: #54B435;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        
+        .btn-primary:hover {
+            background: #469b2d;
+        }
+        
+        .footer {
+            background: #0F172A;
+            color: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 헤더 -->
+    <header class="header">
+        <div class="container mx-auto py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <span class="font-bold text-2xl text-[#54B435]">유니크 특허사무소</span>
+                </a>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <div class="nav-item">
+                        <a href="about.html" class="nav-link">유니크 소개</a>
+                    </div>
+                    <div class="nav-item">
+                        <a href="patent.html" class="nav-link active">서비스 안내</a>
+                        <div class="dropdown-menu">
+                            <a href="patent.html" class="dropdown-item">특허/실용신안 출원</a>
+                            <a href="trademark-design.html" class="dropdown-item">상표, 디자인 출원</a>
+                            <a href="startup.html" class="dropdown-item">창업 및 스타트업 특화 서비스</a>
+                            <a href="dispute-transfer.html" class="dropdown-item">IP 분쟁 대응, 기술 이전 등</a>
+                        </div>
+                    </div>
+                    <div class="nav-item">
+                        <a href="column.html" class="nav-link">칼럼/뉴스레터</a>
+                        <div class="dropdown-menu">
+                            <a href="column.html" class="dropdown-item">유니크 칼럼</a>
+                            <a href="newsletter.html" class="dropdown-item">뉴스레터</a>
+                        </div>
+                    </div>
+                    <div class="nav-item">
+                        <a href="gov-support.html" class="nav-link">소식/정보</a>
+                        <div class="dropdown-menu">
+                            <a href="gov-support.html" class="dropdown-item">정부지원사업 안내</a>
+                        </div>
+                    </div>
+                    <div class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact Us</a>
+                    </div>
+                </nav>
+                
+                <div class="md:hidden">
+                    <button class="focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 서브 히어로 -->
+    <section class="sub-hero text-center">
+        <div class="container">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">IP 분쟁대응 / 기술이전</h1>
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto">
+                고객의 소중한 지식재산권을 보호하고, 그 가치를 실현하는 든든한 파트너가 되겠습니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- 분쟁대응 및 기술이전의 중요성 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">왜 IP 분쟁대응과 기술이전이 중요한가요?</h2>
+            <p class="text-center text-[#2F3B40] text-lg max-w-3xl mx-auto mb-16">
+                스타트업과 중소기업에게 지식재산권은 가장 중요한 자산입니다. 잘 지키고, 잘 활용해야 기업의 미래가 보장됩니다.
+            </p>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="info-card">
+                    <h3 class="text-2xl font-bold mb-4 text-[#0F172A]"><i class="fas fa-shield-alt mr-2 text-[#54B435]"></i>IP 분쟁, 피할 수 없다면 이겨야 합니다.</h3>
+                    <p class="text-[#2F3B40] text-base leading-relaxed">
+                        사업이 성장할수록 경쟁사의 견제와 모방은 필연적으로 발생합니다. 경고장, 침해 소송 등 예기치 못한 분쟁은 기업의 존속을 위협할 수 있습니다. 초기 단계부터 전문가와 함께 철저히 방어하고, 때로는 과감하게 공격하여 시장의 주도권을 지켜내야 합니다.
+                    </p>
+                </div>
+                <div class="info-card">
+                    <h3 class="text-2xl font-bold mb-4 text-[#0F172A]"><i class="fas fa-handshake mr-2 text-[#54B435]"></i>기술이전, 잠자는 특허를 깨우는 방법입니다.</h3>
+                    <p class="text-[#2F3B40] text-base leading-relaxed">
+                        모든 특허를 직접 사업화할 필요는 없습니다. 기술이전을 통해 새로운 수익을 창출하고, 기술가치평가를 통해 기업의 가치를 높여 투자 유치, M&A 등에서 유리한 고지를 점할 수 있습니다. 유니크는 잠재력 있는 기술이 정당한 가치를 인정받고 새로운 사업 기회를 만들도록 돕습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 유니크의 분쟁대응/기술이전 서비스 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">유니크의 분쟁/활용 솔루션</h2>
+            <p class="text-center text-[#2F3B40] mb-12">다양한 실전 경험과 노하우로 최적의 해결책을 제시합니다.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- IP 분쟁 대응 -->
+                <div class="service-card p-6 border-t-4 border-[#54B435]">
+                    <div class="text-center mb-4"><i class="fas fa-gavel text-4xl text-[#54B435]"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">IP 분쟁 대응</h3>
+                    <ul class="text-[#2F3B40] space-y-2 mt-4 text-left">
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>경고장/내용증명 분석 및 답변서 작성</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>특허/상표/디자인 침해 분석 및 감정</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>특허무효심판, 권리범위확인심판 등 심판 대리</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>침해금지 가처분 및 손해배상 소송 연계</span></li>
+                    </ul>
+                </div>
+                
+                <!-- 기술가치평가 -->
+                <div class="service-card p-6 border-t-4 border-[#54B435]">
+                    <div class="text-center mb-4"><i class="fas fa-search-dollar text-4xl text-[#54B435]"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">기술가치평가</h3>
+                    <ul class="text-[#2F3B40] space-y-2 mt-4 text-left">
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>IP 가치 평가 및 등급 부여</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>투자 유치, M&A, 현물출자용 가치평가</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>기술보증기금(KIBO) 연계 자문</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>IP 담보대출 및 금융 컨설팅</span></li>
+                    </ul>
+                </div>
+
+                <!-- 기술이전 및 사업화 -->
+                <div class="service-card p-6 border-t-4 border-[#54B435]">
+                    <div class="text-center mb-4"><i class="fas fa-rocket text-4xl text-[#54B435]"></i></div>
+                    <h3 class="text-xl font-bold text-center mb-3 text-[#0F172A]">기술이전 및 사업화</h3>
+                    <ul class="text-[#2F3B40] space-y-2 mt-4 text-left">
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>기술이전(라이선싱) 계약서 검토 및 작성</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>수요 기업 발굴 및 기술 마케팅</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>기술 거래 협상 및 중개</span></li>
+                        <li class="flex"><i class="fas fa-check text-green-500 mt-1 mr-2"></i><span>정부 기술사업화 지원사업 연계</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 유니크의 성공 사례 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">유니크의 성공 사례</h2>
+            <p class="text-center text-[#2F3B40] mb-12">유니크는 결과로 증명합니다. (유니크 블로그 내용을 바탕으로 각색)</p>
+            <div class.grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="case-card">
+                    <div class="p-6">
+                        <span class="text-sm font-bold text-[#54B435]">#분쟁대응 #권리범위확인심판</span>
+                        <h3 class="text-xl font-bold my-3 text-[#0F172A]">경쟁사 모방 제품에 대한 권리범위확인심판 승소</h3>
+                        <p class="text-[#2F3B40] text-base mb-4">
+                            온라인 쇼핑몰을 운영하는 A사는 경쟁사가 자사 특허 제품의 핵심 기능을 모방하여 판매하는 것을 발견했습니다. 유니크는 침해 분석을 통해 양 제품의 기술적 동일성을 입증하고, 권리범위확인심판을 청구하여 경쟁 제품이 A사 특허 권리범위에 속한다는 심결을 이끌어냈습니다.
+                        </p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="p-6">
+                        <span class="text-sm font-bold text-[#54B435]">#경고장대응 #무효심판</span>
+                        <h3 class="text-xl font-bold my-3 text-[#0F172A]">대기업의 특허 경고장에 대한 성공적 방어</h3>
+                        <p class="text-[#2F3B40] text-base mb-4">
+                            스타트업 B사는 대기업으로부터 특허 침해 경고장을 받고 사업 중단 위기에 처했습니다. 유니크는 상대 특허의 선행기술을 발견하여 무효 가능성이 높다는 점을 근거로 답변서를 발송하고, 동시에 특허무효심판을 제기했습니다. 결국 대기업은 경고를 철회하고, B사는 안정적으로 사업을 이어갈 수 있었습니다.
+                        </p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="p-6">
+                        <span class="text-sm font-bold text-[#54B435]">#기술이전 #수익창출</span>
+                        <h3 class="text-xl font-bold my-3 text-[#0F172A]">휴면 특허 기술이전으로 새로운 수익 모델 창출</h3>
+                        <p class="text-[#2F3B40] text-base mb-4">
+                           C대학 연구실은 우수한 기술력을 보유했으나 사업화되지 못한 휴면 특허를 다수 보유하고 있었습니다. 유니크는 기술의 시장성을 분석하고 수요 기업을 발굴하여 성공적인 기술이전 계약을 중개했습니다. 이를 통해 C대학은 새로운 연구 재원을 확보하고, 기술을 이전받은 기업은 신제품 출시에 성공했습니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 업무 프로세스 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl font-bold text-center">유니크의 업무 프로세스</h2>
+            <p class="text-center text-[#2F3B40] mb-12">체계적이고 투명한 절차로 고객과 함께합니다.</p>
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- 분쟁 대응 프로세스 -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 text-center text-[#0F172A]">IP 분쟁 대응 절차</h3>
+                    <div class="relative">
+                        <div class="process-step">
+                            <div class="process-icon">1</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">상담 및 사건 분석</h4>
+                                <p class="text-sm text-[#2F3B40]">분쟁 현황, 보유 권리, 상대방 정보 등 사실관계 파악</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-icon">2</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">법리 검토 및 전략 수립</h4>
+                                <p class="text-sm text-[#2F3B40]">침해/무효 가능성 분석 및 대응 방향(소송, 심판, 협상) 결정</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-icon">3</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">내용증명/심판/소송 진행</h4>
+                                <p class="text-sm text-[#2F3B40]">전략에 따른 법적 절차 이행 및 서면 제출, 구술 변론</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-icon">4</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">사건 종결 및 사후 관리</h4>
+                                <p class="text-sm text-[#2F3B40]">판결/심결 결과에 따른 후속 조치 및 분쟁 재발 방지 컨설팅</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 기술 이전 프로세스 -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 text-center text-[#0F172A]">기술이전 절차</h3>
+                    <div class="relative">
+                        <div class="process-step">
+                            <div class="process-icon">1</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">기술 분석 및 가치 평가</h4>
+                                <p class="text-sm text-[#2F3B40]">이전 대상 기술의 기술성, 권리성, 시장성 분석 및 가치 산정</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-icon">2</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">기술 마케팅 및 수요처 발굴</h4>
+                                <p class="text-sm text-[#2F3B40]">기술소개자료(SMK) 작성, 온라인 기술장터 등록, 잠재 수요 기업 탐색</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-icon">3</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">협상 및 계약 체결</h4>
+                                <p class="text-sm text-[#2F3B40]">기술료, 실시권 범위 등 계약 조건 협상 및 계약서 작성/검토</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="process-icon">4</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">기술이전 및 사후 관리</h4>
+                                <p class="text-sm text-[#2F3B40]">계약 이행 관리, 기술료 징수, 추가 기술 지원 등 관리</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 상담 신청 CTA -->
+    <section class="bg-white py-16">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold text-[#0F172A] mb-4">혼자 고민하지 마세요.</h2>
+            <p class="text-lg text-[#2F3B40] mb-8 max-w-2xl mx-auto">
+                IP 분쟁과 기술 활용, 복잡하고 어렵게 느껴지시나요?<br>유니크의 20년 경력 대표 변리사가 직접 상담하고 명쾌한 해답을 제시합니다.
+            </p>
+            <a href="contact.html" class="btn-primary text-lg px-8 py-3">
+                <i class="fas fa-calendar-check mr-2"></i>전문가 상담 신청하기
+            </a>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer py-12">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-4">유니크 특허사무소</h3>
+                    <p class="text-gray-300 mb-4">지식재산권의 가치를 극대화하는 파트너</p>
+                    <div class="flex space-x-4">
+                        <a href="https://blog.naver.com/unicpat" target="_blank" class="text-gray-300 hover:text-white">
+                            <i class="fas fa-blog"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">메뉴</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-white">유니크 소개</a></li>
+                        <li><a href="patent.html" class="hover:text-white">서비스 안내</a></li>
+                        <li><a href="column.html" class="hover:text-white">칼럼/뉴스레터</a></li>
+                        <li><a href="gov-support.html" class="hover:text-white">소식/정보</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">고객지원</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+                        <li><a href="https://blog.naver.com/unicpat" target="_blank" class="hover:text-white">블로그</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">연락처</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-2 text-[#54B435]"></i>
+                            <span>인천광역시 서구 청라커낼로 260번길 27 202호</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-2 text-[#54B435]"></i>
+                            <span>010-3131-7960</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-[#54B435]"></i>
+                            <span><a href="mailto:ljunhyek@naver.com" class="hover:text-white">ljunhyek@naver.com</a></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8">
+                <p class="text-center text-gray-400">ⓒ 2024. Unic Patent Law Firm all rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 모바일 메뉴 스크립트는 메인 페이지와 동일하게 유지
+    </script>
+</body>
+</html>

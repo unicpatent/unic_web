@@ -1,0 +1,59 @@
+
+<< 유니크 칼럼 웹페이지 만들기 >>
+
+1. 참고 사이트
+   1.https://thr-pat.co.kr/columns?page_columns=3
+   
+   2. https://www.leeko.com/leenko/news/newsLetterList.do?lang=KR
+
+3.  https://kpmg.com/kr/ko/home/newsletter-channel.html (삼정)
+
+<< 뉴스레터 참고 사이트 >>
+https://kr.youme.com/sub_news/newsletters.aspx
+
+<< 유니크 특허사무소 뉴스레터 발간 목록 >>
+1.제품 출시후 해외 특허 출원이 가능한지 등의 내용이 있습니다(7.18)
+https://stibee.com/api/v1.0/emails/share/_vWu7LmjWD6sVaKCli3h3aRQGgbFaTU
+
+2. 생성형 AI 특허 출원 가이드 - 헬스 트레이닝 콘텐츠 사례 중심으로(7.9)
+- https://stibee.com/api/v1.0/emails/share/FVyR1XZyaBpqu0Ye_7tvhB_Yd-nVNp4
+3. 인공지능 Ai 플랫폼 특허 (6.27)
+https://stibee.com/api/v1.0/emails/share/J688ZThdtdtr5n99cXoz3Co6rwAby78
+
+4. 생성형 인공지능(6.18. 수)
+https://stibee.com/api/v1.0/emails/share/IpX4q_yjNk8yeBFLTRKV2ud-fqHYGTM
+
+1. 최신호 보여주기 세션
+
+원 국제특허법률 사무소, 파이 국제특허법률사무소
+
+2. 목록 보여주기 세션
+각 뉴스레터는 '발행호수', '제목', '발행일' 등의 정보를 포함하여 표 또는 목록 형태로 제공하는 것이 효과적입니다. 각 목록 항목은 해당 뉴스레터의 상세 내용 페이지로 연결되는 링크를 제공하여 방문자가 원하는 정보를 쉽게 탐색할 수 있도록 해야 합니다. 향후 확장을 고려하여 발행일, 키워드, 주제별 필터링 기능 등을 추가하여 사용자가 특정 정보를 쉽게 찾을 수 있도록 편의성을 높일 수 있습니다.   
+
+
+너는 유니크 특허사무소 마케팅 전문가로서 세계 최고의 실력을 갖춘 마케팅 전문가이자, 웹 콘텐츠를 잘 만드는 전문가야.. 나는 유니크 특허사무소 홈페이지 https://www.unicpat.com 과 유니크 특허사무소 네이버 블로그 https://blog.nave.com/unicpat 를 운영하는 마케팅 전문가야, 한국의 예비 창업가, 중소기업, 개인사업자, 스타트업 분들이 많이 우리 홈페이지에 방문하도록 이번에 새롭게 홈페이지 전반적으로 수정하는 리뉴얼 작업을 하고 있어 .. 나는 우선 첨부하는 index.html처럼 메인페이지 html은 다 만들었어, 메인 페이지와 색상톤 등 분위기가 잘 맞도록 네가 칼럼/뉴스레터  메뉴 중 서브 메뉴인 뉴스레터 웹페이지를 만들어줘 나는 메인페이지에서 아래와 같은 색상을 주로 사용했으니, 이에 맞도록 해줘 액센트:#54B435 링크 : #54B435 헤딩글씨: #0F172A 본문 텍스트 : #2F3B40 테두리: #000000 사이트 배경: #EDFBE2 콘텐츠 배경 : #EDFBE2 본문 글꼴: 16px, 400, open sans, sans-serif 
+
+
+뉴스레터 구성은  https://blt.kr/newsletters 사이트와 유사하게 구성하고 싶어, 처음에 유니크 특허 뉴스레터 소개 문구가 들어가고, 구독신청 버튼, 지난 뉴스레터 보기로 구성해줘, 지난 뉴스레터 보기 목록에는 제목과 발행일자가 들어가도록 해줘, 
+
+<< 유니크 칼럼 >>
+
+1. https://kiyul.co.kr/ipguide 처럼 구성, 특허 칼럼, 상표/디자인 칼럼,  기타 지식재산권 관련 칼럼
+
+나는 칼럼 웹페이지를 새롭게 만들려고 해,  상단 부분은 그대로 두고, 본문 내용을 크게 지식재산 전략, 특허 출원, 상표/디자인 출원 으로 섹션을 나누어주고, 1개  섹션안에는 8개씩 컨텐츠 박스가 들어갔으면 해, 
+https://kiyul.co.kr/ipguide 처럼 구성하려고 해
+지식재산 전략에는 
+
+https://blog.naver.com/PostView.naver?blogId=unicpat&logNo=223949571264&categoryNo=12&parentCategoryNo=&from=thumbnailList
+
+
+앞으로 뉴스레터를 추가하는 방법 (매우 간단합니다)
+1.newsletter.html 파일을 텍스트 에디터(VSCode, 메모장 등)로 엽니다.
+2.파일의 거의 맨 끝으로 스크롤하여 </body> 태그 바로 위에 있는 <script> 블록을 찾습니다.
+3. const newsletters = [ 바로 아랫줄에 새로운 뉴스레터 정보를 아래 형식에 맞춰 추가합니다.
+{
+    title: "여기에 새 뉴스레터 제목을 입력하세요",
+    link: "여기에 새 뉴스레터의 공유 링크를 붙여넣으세요",
+    date: "YYYY.MM.DD 형식으로 발행일을 입력하세요"
+},
+// 기존에 있던 다른 뉴스레터 목록...

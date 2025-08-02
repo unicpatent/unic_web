@@ -1,0 +1,659 @@
+<ul class="thumblist">
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223949571264&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA3MDdfMjQ5/MDAxNzUxODUyMzMyMTYx.ArpovvrMEUyPi-ah52YNAI2lstC6jnRp0sTL9LiJqG0g.jF8eI_u15G_7wXpJzZQlRH8rh-YAtCU5Clptbawiagwg.PNG/90_%C0%CE%B0%F8%C1%F6%B4%C9%C6%AF%C7%E3.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">RAG 기반 LLM 인공지능 특허에 대해</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2시간 전</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 1
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223946298195&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA3MjFfOTAg/MDAxNzUzMDYyMTA2ODg2.5QaXXwlm43fNS5qpKKtSLltI15dy4ByL2sJ5Ueh9S9Ug.ohu8RsSgXEqHVFv2IcB1_3WMDJauI1w4-i1OjWo1Zc8g.PNG/ChatGPT_Image_2025%B3%E2_7%BF%F9_21%C0%CF_%BF%C0%C0%FC_10_32_12.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">특허권 침해에 대한 특허권자가 취할 수 있는 현실적 대응 루트에 대한 장단점</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 7. 25.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 4
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223943846373&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA3MjFfMjky/MDAxNzUzMDYzMjQzMzY2.7xoYLxuRsQlKy96Et6YNnOuWz_4imFvIxSckb9tZi-Eg.LPc6TuGN04h3_k3EEdpPixUbZ-deSZUPEXRwn_cOnnEg.PNG/%C6%AF%C7%E3%B1%C7%C0%DA%C0%C7_%B9%CE%C7%FC%BB%E7%BB%F3_%C1%B6%C4%A1_%B9%D7_%BB%F3%B4%EB%B9%E6%C0%C7_%B4%EB%C0%C0.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">특허권 침해에 대한 특허권자의 민형사상 조치 및 상대방의 대응</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 7. 23.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 6
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223937287458&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA3MTRfMTMw/MDAxNzUyNDY0OTc2NDEx.xhlnA9fJI2sTTwDNJiCdyLmd_cNgtZMU3p1nn1tZNJ0g.7zK-_kkN9SxGZSYztZ1ujhwe-LKUTxn5Oe5AFd_mHO0g.PNG/%BB%FD%BC%BA%C7%FC_AI%BF%CD_%BD%C4%C7%B0%BB%EA%BE%F7.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">생성형 AI와 식품 산업의 만남, 특허 전략은?</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 7. 21.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 4
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223921683953&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA3MDFfMTYg/MDAxNzUxMzMxNDg1NTQy.T4bNb9TsH3c4aYwBMWoOdZoX1P3Ib1IcgA7EZDp8DIEg.m1luo02pkDyVjN3AdkwDGGMTKgPNyHrlqyCeWYgzPIcg.PNG/%BB%F3%C7%A5%C4%A7%C7%D8%B0%E6%B0%ED%C0%E52_%B4%EB%C0%C0%B9%E6%BE%C8.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">상표 침해 경고장을 받은 경우 2 - 침해가 인정되는 경우의 대응법</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 7. 4.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 5
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223910899081&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA2MjNfODQg/MDAxNzUwNjU0ODM1MDcw._TCYNRH5YzxjRB8FCjBnCgyBEEfGeLEKYSOQBDVYG8og.h_3XeSjisbMm9IpYtE2KXiusaQ2H60i0ETEMxCTq95wg.JPEG/AI_%C7%C3%B7%A7%C6%FB_%C6%AF%C7%E3_%BA%D0%BC%AE_%BD%BA%C5%B8%C0%CF2.jpg?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">인공지능 AI 플랫폼 특허 분석 - 네이버는 어떤 생성형 AI 특허를 출원했을까?</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 6. 26.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 6
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223901008880&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA2MThfMTYx/MDAxNzUwMjE4NDE0NDEx.cwgLWh67r2w7lCz-Kmjs9XN04EykdXm-Ezd8jROvW3wg.9BVnps3ukSfBjGb2TrMTWXh58sBBa0yvpit7kXLnGXYg.JPEG/1.jpg?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">생성형 인공지능(AI) 기술로 만든 얼굴합성 영상이 나를 사칭하는 것이 아닌지? AI...</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 6. 18.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 10
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223901032612&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA2MTZfMTAx/MDAxNzUwMDUwODc4OTI1.crNIlivIL0e8XJ7uBm4xGiY0GPdxi1cOIWAAKuGAhlAg.Mh3o3q2F2GeQxKK_SYYs2XsaarnfeHRb4n3lhmDwvykg.PNG/%BB%F3%C7%A5%C4%A7%C7%D8%B0%E6%B0%ED%C0%E5%B4%EB%C0%C0%B9%E6%BE%C8-%C0%AF%B4%CF%C5%A9_%C6%AF%C7%E3.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">상표 침해 경고장을 받은 경우, 당황하지 마세요!</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 6. 17.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 6
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223901000476&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA2MTZfMTU2/MDAxNzUwMDQwMzYxMTIz.RH3kjUw4C0ZA8GFzcpVHDeoncjajxzo0C82CBb1hoVgg.iqMTQGU-2gHmOVqyBIXb5LWdMnEFNP7L7jtz2cAr3lQg.PNG/%B0%B3%C0%CE%C1%A4%BA%B8%C0%AF%C3%E2.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">40억건의 개인정보 유출 사건? - 인공지능 보안 특허와 기술 흐름 알아보기</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 6. 16.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 6
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223894649062&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA2MDlfMjI1/MDAxNzQ5NDY0MDU3NDIx.iNTJdgGXFeIspnTZzdA4vOZ-Hu9ZgMsu-TGarOMiN3Mg.mXsCjKYDQ9LdRMZUf_mmDp0SuUTcZcqR7dcRSuFOOSgg.JPEG/%BD%BA%B8%B6%C6%AE%C6%CA.jpg?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">인공지능(AI) 기반 스마트 농업 - 이재명 정부 인공지능(AI) 정책 알아보기 1</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 6. 10.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 6
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223892938649&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA2MDZfNDIg/MDAxNzQ5MTc1MTQ5MTU2.x2dU5OcP29rVbHTx696MnmiVpXEh7qXSxo7AOPypTzsg.OEVYCJeCLpU048YdQd_fb5gqsqBT5vbpZQN5XScSiPYg.PNG/ChatGPT_Image_2025%B3%E2_6%BF%F9_6%C0%CF_%BF%C0%C0%FC_10_58_52.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">[LG에너지솔루션 vs 선와다] 유럽 특허 침해소송에서 승소!</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 6. 9.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 3
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223873935956&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA1MTZfMjI0/MDAxNzQ3MzgxMjQwODYz.LUWqjMR46ZnL2liZ3FSZDl5vS2ZNm_PmGUh74SEoO8Ag.Y-La-Krb0dCbSVk0wHFTFME4cUQOrYqIV2JX4wmGVYMg.PNG/%C0%AF%B4%CF%C5%A9_%BD%E6%B3%D7%C0%CF_%C3%AA%BA%BF_%C1%F6%BD%C4%C0%E7%BB%EA%B1%C7%BA%B8%C8%A3%C0%FC%B7%AB_%C3%D6%C1%BE.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">새롭게 개발한 챗봇 서비스 시스템의 특허 등 지식재산권 보호 전략</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 6. 2.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 5
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223869299848&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA1MTZfMTI4/MDAxNzQ3MzgzMzI1MDY2.yOJ25MsfhoOi-DZX4k1u471pv1lPdadkIG-UosG9sdsg.JOTKiZbiQjYDaw4Zx862b20rEFagk3UmXL8bCHO-DXgg.PNG/1%B0%C7_%C3%E2%BF%F8_%BD%E6%B3%D7%C0%CF.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">[특허·실용신안 동시 등록 성공 사례] 1건 출원으로 두 개 등록받기 전략!</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 5. 28.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 5
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223869307291&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA1MjNfMjIw/MDAxNzQ3OTY2MjExODgy.aN8HummVbOLdNBaH4rgpk29HA0AzFB5STVDZ5OV7mKYg.l1NVC7_8teNRrKVv6sPwLtycdcw6yzljWFBI6DQlwVgg.PNG/%C4%A7%C7%D82%BD%E6%B3%D7%C0%CF.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">특허등록을 받은 기술로 만든 제품인데, 특허 침해라니요?</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 5. 23.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 4
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223864231117&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA1MTJfNiAg/MDAxNzQ3MDI0NzQyMDUz.R9n2aevYj0_1t7AnxwQ-gxZYV5pdSU8eW4CXZ1W_Fv0g.R_dLsvC1FnxjXsOk3I9piy1bWFZNJLCTO1trvsbqjm4g.PNG/%C0%AF%B4%CF%C5%A9_%BD%E6%B3%D7%C0%CF_SKT_%B5%D1%C2%B0%C1%D9%C1%D6%C8%B2.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">SKT 유심 해킹 사건과 해킹 방지 특허</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 5. 13.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 12
+											</span>
+										</div>
+									</a>
+								</li>
+							
+								
+								<li class="item">
+									<a href="/PostView.naver?blogId=unicpat&amp;logNo=223861808468&amp;categoryNo=12&amp;parentCategoryNo=&amp;from=thumbnailList" class="link pcol2">
+										
+										<div class="area_thumb">
+											<img src="https://postfiles.pstatic.net/MjAyNTA1MTFfMjg4/MDAxNzQ2OTM0MDU1OTYy.9QwsSzlgtLp0JwimgNYVmUxYv4keviQaJEboEDUxIpIg.QpxF5d9jWSpzyo4721sqC8XaXeLTM0AaAfnxVzVU6gYg.PNG/ChatGPT_Image_2025%B3%E2_5%BF%F9_8%C0%CF_%BF%C0%C8%C4_03_44_07.png?type=a238_flexible" alt="" onerror="this.onerror=null;this.src='https://ssl.pstatic.net/static/blog/no_image2.svg'" class="thumb">
+											
+												
+												
+												
+											
+										</div>
+										
+										<div class="area_text">
+											<i class="cline"></i>
+											<strong class="title ell">내 제품이 침해일까? 사례로 보는 특허 침해 리스크 대응법</strong>
+
+											<div class="wrap_icon_round">
+											
+											
+												
+												
+												
+											
+											
+											
+												
+												
+												
+											
+											</div>
+											
+											
+											<span class="date">2025. 5. 11.</span>
+											<span class="read">
+												<i class="icon"><span class="blind">댓글수</span></i> 8
+											</span>
+										</div>
+									</a>
+								</li>
+							
+							</ul>

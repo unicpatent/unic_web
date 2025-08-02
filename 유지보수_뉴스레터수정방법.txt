@@ -1,0 +1,40 @@
+(New) 유니크 뉴스레터 업데이트 가이드
+이 문서는 웹사이트(index.html, newsletter.html)에 새로운 뉴스레터를 추가하는 방법을 설명합니다.
+핵심 요약
+수정할 파일: newsletter-data.js 파일 하나만 수정하면 됩니다.
+추가 위치: 목록(배열)의 가장 맨 위에 새로운 뉴스레터 정보를 추가합니다.
+
+뉴스레터 추가 방법 (Step-by-Step)
+1. newsletter-data.js 파일 열기
+
+2. 코드 템플릿 복사 및 붙여넣기
+const newsletters = [ 바로 아랫줄에 아래 코드 템플릿을 복사해 붙여넣습니다.
+[복사할 코드 템플릿]
+Generated javascript
+{
+     title: "여기에 새 뉴스레터 제목을 입력하세요",
+     link: "여기에 새 뉴스레터의 링크 주소를 입력하세요",
+     date: "YYYY.MM.DD"
+ },
+Use code with caution.
+JavaScript
+3. 내용 수정하기 (예시)
+[수정 후 예시]
+Generated javascript
+const newsletters = [
+    // ▼▼▼ 여기에 새로 추가하세요 ▼▼▼
+    {
+        title: "8월 최신 뉴스레터: 스타트업을 위한 상표권 전략",
+        link: "https://example.com/newsletter/new-link",
+        date: "2025.08.05"
+    },
+    // ▲▲▲ 추가 완료 (뒤에 쉼표(,) 확인!) ▲▲▲
+    {
+        title: "제품 출시 후 해외 특허 출원이 가능한가요?",
+        link: "...",
+        date: "2025.07.18"
+    },
+    // ...
+];
+Use code with caution.
+JavaScript

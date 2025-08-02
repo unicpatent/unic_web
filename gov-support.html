@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>유니크 특허법률사무소 - 정부지원사업 안내</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            color: #2F3B40;
+            background-color: #f9fafb;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-link {
+            color: #2F3B40;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+            padding: 0.5rem 0.25rem;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #54B435;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #54B435;
+            transition: width 0.3s;
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+        .nav-item {
+            position: relative;
+        }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            min-width: 200px;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+            border-radius: 4px;
+            padding: 0.5rem 0;
+            z-index: 100;
+            margin-top: 10px;
+        }
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+        .dropdown-item {
+            display: block;
+            padding: 0.75rem 1.25rem;
+            color: #2F3B40;
+            white-space: nowrap;
+            transition: background 0.3s, color 0.3s;
+        }
+        .dropdown-item:hover {
+            background: #f0fdf4;
+            color: #54B435;
+        }
+        .page-banner {
+            background-color: #EDFBE2;
+            padding: 140px 0 60px 0;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            color: #0F172A;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            width: 60px;
+            height: 3px;
+            background: #54B435;
+            transform: translateX(-50%);
+        }
+        .btn-primary {
+            background: #54B435;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        .btn-primary:hover {
+            background: #469b2d;
+        }
+        .btn-outline {
+            border: 2px solid #54B435;
+            color: #54B435;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s, color 0.3s;
+        }
+        .btn-outline:hover {
+            background: #54B435;
+            color: white;
+        }
+        .footer {
+            background: #0F172A;
+            color: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <!-- 페이지 배너 -->
+    <section class="page-banner">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl font-bold text-[#0F172A] mb-4">정부지원사업</h1>
+            <p class="text-lg text-[#2F3B40] max-w-3xl mx-auto">
+                국가 R&D 지원사업 신청에 필요한 특허 관련 자료를 제공하며, 과제 준비부터 제안서 작성, 선정 및 결과보고서까지 함께 고민하고 작성합니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- 정부 지원 사업 종류 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl text-center">정부 지원 사업 종류</h2>
+            <div class="mt-12 overflow-x-auto">
+                <div class="bg-white shadow-lg rounded-lg border border-gray-200">
+                    <table class="min-w-full">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="py-4 px-6 text-left text-sm font-bold text-[#0F172A] uppercase tracking-wider">주관기관</th>
+                                <th class="py-4 px-6 text-left text-sm font-bold text-[#0F172A] uppercase tracking-wider">사업명</th>
+                                <th class="py-4 px-6 text-left text-sm font-bold text-[#0F172A] uppercase tracking-wider">주요내용</th>
+                                <th class="py-4 px-6 text-left text-sm font-bold text-[#0F172A] uppercase tracking-wider">사이트 바로가기</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <!-- ▼▼▼▼▼ 1. 사이트 바로가기 색상 수정 ▼▼▼▼▼ -->
+                            <tr>
+                                <td class="py-4 px-6 whitespace-nowrap font-medium">창업진흥원</td>
+                                <td class="py-4 px-6">예비창업패키지, 초기창업패키지, 창업도약패키지, 초격차 스타트업, 아기유니콘 200, 재도전 성공패키지, 창업중심대학</td>
+                                <td class="py-4 px-6">창업 관련 지원 사업</td>
+                                <td class="py-4 px-6">
+                                    <a href="https://www.k-startup.go.kr" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline">www.k-startup.go.kr</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 whitespace-nowrap font-medium">중소벤처기업진흥공단</td>
+                                <td class="py-4 px-6">창업성공 패키지</td>
+                                <td class="py-4 px-6">39세 이하 창업 지원 사업</td>
+                                <td class="py-4 px-6">
+                                    <a href="https://www.kosmes.or.kr/nsh/map/main.do" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline">www.kosmes.or.kr</a>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td class="py-4 px-6 whitespace-nowrap font-medium">한국 환경 산업 기술원</td>
+                                <td class="py-4 px-6">에코스타트업</td>
+                                <td class="py-4 px-6">환경관련 유망기업 지원</td>
+                                <td class="py-4 px-6">
+                                    <a href="https://www.keiti.re.kr/site/keiti/main.do" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline">www.keiti.re.kr</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 whitespace-nowrap font-medium">지식재산센터 (경제진흥원)</td>
+                                <td class="py-4 px-6">IP 나래, IP 디딤돌, 중소기업 IP 바로지원</td>
+                                <td class="py-4 px-6">예비, 초기 창업자 지원, 중소기업 IP 지원</td>
+                                <td class="py-4 px-6">
+                                    <a href="https://www.ripc.org/www2/portal/main.do" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline">www.ripc.org</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 whitespace-nowrap font-medium">한국지식재산보호원</td>
+                                <td class="py-4 px-6">국제 지재권분쟁 대응전략 지원사업</td>
+                                <td class="py-4 px-6">해외진출시 특허, 상표·디자인의 권리보호, 분쟁 대응</td>
+                                <td class="py-4 px-6">
+                                    <a href="https://www.koipa.re.kr" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline">www.koipa.re.kr</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 whitespace-nowrap font-medium">한국스마트컨설팅협회</td>
+                                <td class="py-4 px-6">혁신 바우처, 지식서비스 R&D, 소상공인 역량강화사업</td>
+                                <td class="py-4 px-6">중소기업, 소상공인 지원 사업</td>
+                                <td class="py-4 px-6">
+                                    <a href="https://www.kospa.or.kr" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline">www.kospa.or.kr</a>
+                                </td>
+                            </tr>
+                            <!-- ▲▲▲▲▲ 여기까지 수정 ▲▲▲▲▲ -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 진행중이거나 예정인 사업 공고 -->
+    <section class="py-16" style="background-color: #EDFBE2;">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl text-center">진행중이거나 예정인 사업 공고</h2>
+            <!-- ▼▼▼▼▼ 2. 동적 콘텐츠를 위한 컨테이너로 변경 ▼▼▼▼▼ -->
+            <div id="gov-projects-container" class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 자바스크립트가 여기에 사업 공고 카드를 채웁니다. -->
+            </div>
+            <!-- ▲▲▲▲▲ 여기까지 수정 ▲▲▲▲▲ -->
+        </div>
+    </section>
+
+    <!-- IP 지원사업 준비 섹션 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto">
+            <h2 class="section-title text-3xl text-center">IP 지원사업 준비</h2>
+            <div class="max-w-3xl mx-auto text-center mb-8">
+                <p class="text-[#2F3B40] leading-relaxed">
+                    관심 IP 지원사업이나 R&D 사업을 적어주시면, 공고시 메일 드리겠습니다.<br>
+                    신청서나 사업계획서에 IP 관련 내용이 필요하시면 문의주시기 바랍니다.
+                </p>
+            </div>
+            
+            <!-- ▼▼▼▼▼ 3, 4, 5번 항목 수정 ▼▼▼▼▼ -->
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-lg border border-gray-200">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Web3Forms API 연동 정보 -->
+                    <input type="hidden" name="access_key" value="dd3c9ad5-1802-4bd1-b7e6-397002308afa">
+                    <input type="hidden" name="redirect" value="http://127.0.0.1:5500/thanks.html">
+                    <input type="hidden" name="subject" value="정부지원사업 준비 신청">
+
+                    <div class="mb-4">
+                        <label for="name" class="block text-lg font-medium text-[#2F3B40] mb-2">이름 *</label>
+                        <input type="text" id="name" name="name" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#54B435]" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="email" class="block text-lg font-medium text-[#2F3B40] mb-2">이메일 *</label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#54B435]" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="phone" class="block text-lg font-medium text-[#2F3B40] mb-2">연락처</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#54B435]">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="project-name" class="block text-lg font-medium text-[#2F3B40] mb-2">관심 사업명</label>
+                        <input type="text" id="project-name" name="관심_사업명" placeholder="관심 사업명을 입력하세요." class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#54B435]">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="project-details" class="block text-lg font-medium text-[#2F3B40] mb-2">필요한 선행조사 및 특허동향</label>
+                        <textarea id="project-details" name="필요조사_및_특허동향" rows="6" placeholder="신청서나 사업계획서에 필요한 내용을 입력하세요." class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#54B435]"></textarea>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-[#2F3B40] mb-2 font-medium">개인정보 수집/이용 및 동의 및 비밀엄수 안내 <span class="text-red-500">*</span></label>
+                        <div class="border rounded-md bg-gray-50 text-sm text-gray-700">
+                            <textarea rows="3" id="privacy-policy-textarea-gov" class="w-full p-3 bg-transparent border-0 resize-none focus:outline-none leading-relaxed" readonly>보내주신 개인정보 및 아이디어 내용, 상표 등에 대해 비밀을 엄수합니다.
+본 동의는 거부할 수 있으며 거부 시 상담서비스가 제한됩니다.
+
+수집·이용 목적 - 상담신청 답변 처리 등
+수집 항목 - 이름, 연락처, 이메일, 아이디어 내용 등
+보유 및 이용 기간 - 상담완료 시</textarea>
+                        </div>
+                        <div class="mt-3 flex items-center">
+                            <input type="checkbox" id="privacy-consent-gov" name="privacy_consent" class="h-4 w-4 text-[#54B435] focus:ring-[#54B435] border-gray-300 rounded" required>
+                            <label for="privacy-consent-gov" class="ml-2 block text-sm text-[#2F3B40]">개인정보 수집/이용에 동의합니다.</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary w-full text-lg py-3">IP 지원사업 준비 신청하기</button>
+                </form>
+
+                <p class="text-center mt-6 text-sm text-gray-500">
+                    * 전화로 문의주셔도 됩니다: <strong class="text-[#54B435]">032-288-7960, 010-3131-7960</strong>
+                </p>
+                <!-- ▲▲▲▲▲ 여기까지 수정 ▲▲▲▲▲ -->
+            </div>
+        </div>
+    </section>
+
+<div id="footer-placeholder"></div>
+
+<!-- 스크립트 로드 순서가 중요합니다. -->
+<script src="../load.js"></script>
+<script src="gov-support-data.js"></script>
+<script src="update-gov-support.js"></script>
+<script>
+    // 개인정보 동의란 스크롤 스크립트
+    document.addEventListener('DOMContentLoaded', function() {
+        const privacyTextarea = document.getElementById('privacy-policy-textarea-gov');
+        if (privacyTextarea) {
+            // textarea의 스크롤을 약간 내려서 첫 줄이 가려지도록 함
+            privacyTextarea.scrollTop = 20; 
+        }
+    });
+</script>
+
+</body>
+</html>
